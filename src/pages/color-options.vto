@@ -4,14 +4,22 @@ url: /color-options.css
 
 :root {
 {{# HSL hues, 1-359 #}}
---h: {{ colorscheme.hue }}; --c: {{ colorscheme.complement }}; --a: {{ colorscheme.analogous }}; /* analogous to complement, not hue */
+--xeo-h: {{ colorscheme.hue }};
+--xeo-c: {{ colorscheme.complement }};
+--xeo-a: {{ colorscheme.analogous }}; /* analogous to complement, not hue */
 
 {{# color mixing values #}}
 
 {{# saturations #}}
---sh: {{ colorscheme.sathi }}%; /* saturation high */ --sm: {{ colorscheme.satmid }}%; /* saturation medium */ --sl: {{ colorscheme.satlo }}%; /* saturation low
-(muted) */
+--xeo-sh: {{ colorscheme.sathi }}%; /* saturation high */
+--xeo-sm: {{ colorscheme.satmid }}%; /* saturation medium */
+--xeo-sl: {{ colorscheme.satlo }}%; /* saturation low (muted) */
 
 {{# shades #}}
---xl: {{ colorscheme.xlight }}%; /* xlight */ --lr: {{ colorscheme.lighter }}%;
-/* lighter */ --l: {{ colorscheme.lightness }}%; /* lightness */ --m: {{ colorscheme.midrange }}%; /* midrange */ --lm: {{ colorscheme.lowmid }}%; /* lowmid */ --d: {{ colorscheme.darkness }}%; /* darkness */ --dr: {{ colorscheme.darker }}%; /* darker */ }
+--xeo-xl: {{ colorscheme.xlight }}%; /* xlight */
+--xeo-lr: {{ colorscheme.lighter }}%; /* lighter */
+--xeo-l: {{ colorscheme.lightness }}%; /* lightness */
+--xeo-m: {{ colorscheme.midrange }}%; /* midrange */
+--xeo-lm: {{ colorscheme.lowmid }}%; /* lowmid */
+--xeo-d: {{ colorscheme.darkness }}%; /* darkness */
+--xeo-dr: {{ colorscheme.darker }}%; /* darker */ }
