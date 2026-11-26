@@ -1,5 +1,6 @@
 .body {
   font: var(--font-body);
+  font-feature-settings: "liga" 1, "calt" 1;
   letter-spacing: var(--font-body-spacing);
   color: var(--color-text);
 

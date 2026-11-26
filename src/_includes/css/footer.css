@@ -1,5 +1,6 @@
 .footer {
   display: flex;
+  flex-wrap: wrap;
   justify-content: center;
   text-align: center;
   gap: 0.5em;
@@ -11,5 +12,6 @@
 
   p {
     font: var(--font-small);
+    align-items: center;
   }
 }

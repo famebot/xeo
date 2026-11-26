@@ -18,9 +18,14 @@
 @import "css/post-list.css" layer(components);
 @import "css/post.css" layer(components);
 @import "css/toc.css" layer(components);
+@import "css/feed-bar.css" layer(components);
 
 @layer components {
   /** pagefind */
+}
+
+@view-transition {
+  navigation: auto;
 }
 
 body {

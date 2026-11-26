@@ -1,0 +1,13 @@
+.feed-bar { 
+  display: inline-flex;
+  column-gap: 0.3em;
+  justify-content: center;
+  align-items: center;
+  margin-inline-end: 0.6em;
+
+  a {
+    align-items: center;
+    display: inline-flex;
+  }
+}
+
