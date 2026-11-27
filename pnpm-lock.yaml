@@ -193,6 +193,9 @@ importers:
       '@lumeland/plugin-feed':
         specifier: ^1.0.0
         version: 1.0.0(@lumeland/core@1.0.1)
+      '@lumeland/plugin-google-fonts':
+        specifier: ^1.0.0
+        version: 1.0.0(@lumeland/core@1.0.1)
       '@lumeland/plugin-lightningcss':
         specifier: ^1.0.0
         version: 1.0.0(@lumeland/core@1.0.1)
@@ -620,6 +623,11 @@ packages:
 
   '@lumeland/plugin-feed@1.0.0':
     resolution: {integrity: sha512-RR7WGcO9dp9VMO65PHbVoZU/KyZR9ABf6ktXfKj1qt7LSRuittxvAMBpmYkrtTseZumJx+n6Pp6UImCx9rZuaw==}
+    peerDependencies:
+      '@lumeland/core': ^1.0.0
+
+  '@lumeland/plugin-google-fonts@1.0.0':
+    resolution: {integrity: sha512-WEeqkTF3jcyAjMy40lI757bZVrVhDL7kKg7HH3+1AwzX775rOx3ZEvE7kMCbJRX9aUpSGjosGFCpT+lPO0l+rg==}
     peerDependencies:
       '@lumeland/core': ^1.0.0
 
@@ -1586,6 +1594,10 @@ snapshots:
     dependencies:
       '@lumeland/core': 1.0.1
       fast-xml-builder: 1.3.1
+
+  '@lumeland/plugin-google-fonts@1.0.0(@lumeland/core@1.0.1)':
+    dependencies:
+      '@lumeland/core': 1.0.1
 
   '@lumeland/plugin-json@1.0.0(@lumeland/core@1.0.1)':
     dependencies:

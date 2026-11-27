@@ -17,10 +17,10 @@ import toc from "@lumeland/plugin-toc";
 import markdownFootnotes from "@lumeland/plugin-markdown-footnotes";
 import lumeCms from "@lumeland/plugin-cms";
 import cms from "./cms.ts";
+import googleFonts from "@lumeland/plugin-google-fonts";
 // need to import:
 // extractDate
 // favicon
-// googleFonts
 // image
 
 // https://github.com/mdit-plugins/mdit-plugins
@@ -113,11 +113,6 @@ export default function (userOptions?: Options) {
   return (site: Lume.Site) => {
     site.data("colorscheme", options.colors);
 
-    // site.use(googleFonts({
-    //   cssFile: "styles.css",
-    //   placeholder: "/* google-fonts */",
-    //   fonts: options.fonts,
-    // }))
     // .use(extractDate())
     // .use(favicon(options.favicon))
     // .use(image())
@@ -125,6 +120,11 @@ export default function (userOptions?: Options) {
     // .ignore("README.md")
     // .ignore("LICENSE.md")
     site
+      .use(googleFonts({
+        cssFile: "style.css",
+        placeholder: "/* google-fonts */",
+        fonts: options.fonts,
+      }))
       .use(basePath())
       .use(toc())
       .use(prism(options.prism))
