@@ -22,8 +22,8 @@ The **fastest and easiest** way to configure this theme is running the command:
 npm create lume -- --theme @famebot/xeo
 ```
 
-It will create a new project with Simple Blog configured that you can see at
-`http://localhost:3000`.
+It will create a new project with Xeo configured that you can browse at
+`http://localhost:3000` once you run the `serve` command.
 
 ## Edit content
 
